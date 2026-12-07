@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân (Khổng Tiến Dương) · Lớp: L3A · Repo: K5-L3A-Tra
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Khổng Tiến Dương (cá nhân) | 3A202603467 | Cá nhân thực hiện toàn bộ CP1–CP4 |  |
+| 1 | Khổng Tiến Dương (cá nhân) | 3A202603467 | Cá nhân thực hiện toàn bộ CP1–CP4 | có |
 
 # Cá nhân
 
